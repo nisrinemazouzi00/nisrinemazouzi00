@@ -10,10 +10,10 @@ Passionate about <b>Network Security, Threat Analysis & Secure Systems</b>
 # 🔐 About Me
 
 🎓 Master’s Student in **Cybersecurity**
-💻 **Software Engineering Graduate**
-🌐 Strong foundation in **Networking** *(TCP/IP, DNS, VLANs, OSPF, BGP)*
-🛡️ Hands-on experience with **security tools & vulnerability assessment**
-🚀 Always learning and exploring **cyber defense strategies**
+**💻Software Engineering Graduate**
+**🌐 Strong foundation in **Networking** *(TCP/IP, DNS, VLANs, OSPF, BGP)**
+**🛡️ Hands-on experience with **security tools & vulnerability assessment**
+**🚀 Always learning and exploring **cyber defense strategies**
 
 ---
 
